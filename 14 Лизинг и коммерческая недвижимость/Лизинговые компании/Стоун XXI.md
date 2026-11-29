@@ -4,8 +4,8 @@ status: stub
 relation: лизинговая компания
 site: https://www.stone-xxi.ru/
 agent_page: https://www.stone-xxi.ru/about/partners/
-inn: 
-contact: 
+inn: 7710329843
+contact: +7 (495) 981-19-90, lease@stone-xxi.ru
 last_contact: 
 stage: не связывались
 readiness: неизвестно
